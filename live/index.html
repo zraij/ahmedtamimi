@@ -12,12 +12,16 @@
 <body>
 <div id="gl"></div><div id="surf"></div><div id="cur" hidden></div>
 <header id="top"><div><b id="ttl"></b><span id="hint"></span></div><i id="st" hidden></i></header>
+<div id="flash"></div><svg id="map" viewBox="-5.3 -3.5 10.6 7" hidden></svg>
 <div id="scan" hidden><div><b></b><b></b><b></b><b></b></div><p>وجّه الكاميرا على الصفحة كاملة</p></div>
 <section id="panel">
-  <div class="tr"><div class="pb"><i id="bar"></i></div><div class="row"><button id="bA">✍️ ارسمها لي</button><button id="bR">↺ امسح</button><button id="bM">☰ كل الصفحات</button></div></div>
+  <div class="tr"><div class="pb"><i id="bar"></i></div><div class="row"><button id="bA">✍️ ارسمها لي</button><button id="bR">↺ امسح</button><button id="bS">📦 المجسم مباشرة</button></div></div>
   <div class="lv"><button id="bF" aria-label="تصغير اللوحة"></button><div class="q"><span id="law" dir="ltr"></span><p id="ask"></p></div><div id="cards"></div><svg id="ch" viewBox="0 0 366 84" direction="ltr" hidden></svg><div id="tab"></div><p id="note" hidden></p><div id="ctl"></div><div class="row"><button id="bR2">↺ ارسم من جديد</button><button id="bN" class="gold">الصفحة التالية ←</button></div></div>
 </section>
-<section id="start"><div class="in"><small>فيزياء السادس العلمي  •  الفصل الرابع: الموجات الكهرومغناطيسية</small><h1>مرّر إصبعك<br>وتشتغل</h1><h2 id="stl"></h2><p id="spg"></p><button id="goA" class="gold">📷 بالكاميرا فوق الملزمة</button><button id="goT">✍️ باللمس على الشاشة</button><button id="goM" class="ln">☰ كل الصفحات</button><footer>الأستاذ أحمد التميمي<span>تصميم أثر أكاديمي</span></footer></div></section>
+<section id="start"><div class="in"><small>فيزياء السادس العلمي  •  الفصل الرابع: الموجات الكهرومغناطيسية</small><h2 id="stl"></h2><p id="spg"></p><h3>اختر طريقة التجربة</h3>
+<button id="goP" class="way"><i>📷</i><b>واقع معزز عادي</b><span>وجّه الكاميرا على الصفحة ويطلع المجسم مباشرة</span></button>
+<button id="goA" class="way gold"><i>✍️</i><b>واقع معزز بالرسم</b><span>مرّر إصبعك على الخط المنقّط، تنفتح الورقة ويطلع المجسم</span></button>
+<div class="sep">بلا كاميرا، على الشاشة</div><div class="two"><button id="goTP">المجسم مباشرة</button><button id="goT">بالرسم</button></div><button id="goM" class="ln">☰ كل الصفحات</button><footer>الأستاذ أحمد التميمي<span>تصميم أثر أكاديمي</span></footer></div></section>
 <section id="menu" hidden><div class="mh"><h2>صفحات حيّة — ملزمة الأستاذ أحمد التميمي</h2><button id="mx" aria-label="إغلاق">✕</button></div><div id="list"></div></section>
 <div id="load" hidden><i></i><p>جارٍ تشغيل الكاميرا…</p></div><div id="toast" role="status"></div>
 <script type="module" src="app.js"></script>
